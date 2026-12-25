@@ -56,6 +56,22 @@ The plugin is written for the 1.0 US `gta_sa.exe`. The menu and HUD are drawn wi
 
 ---
 
+## Screenshots
+
+### Radio Menu
+
+<p align="center">
+  <img src="assets/s1.png" width="800"/>
+</p>
+
+### Menu and Now-Playing HUD
+
+<p align="center">
+  <img src="assets/s2.png" width="800"/>
+</p>
+
+---
+
 ## Prerequisites
 
 - **Grand Theft Auto: San Andreas 1.0 US** (PC). The plugin is built for the 1.0 US executable.
