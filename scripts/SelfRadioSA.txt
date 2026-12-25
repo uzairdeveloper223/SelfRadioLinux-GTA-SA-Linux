@@ -1,0 +1,14 @@
+// Self Radio for GTA San Andreas - SCM ticker.
+// CLEO loads SelfRadioSA.cleo, which registers the custom opcode 2C10
+// ("selfradio_tick"). This tiny script calls it once per game frame; the
+// plugin does all of the real work (input, menu, playback, HUD).
+//
+// Compile with scripts/opcodes.ini supplied through --ini (see build.sh).
+{$CLEO .cs}
+
+03A4: script_name 'SLFRAD'
+
+:SELF_RADIO_LOOP
+0001: wait 0 ms
+2C10: selfradio_tick
+0002: jump @SELF_RADIO_LOOP

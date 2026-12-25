@@ -1,0 +1,8 @@
+; Export names of the stand-in CLEO.asi.
+; Real CLEO.asi 4.4.4 exports only the stdcall-decorated names, including the
+; leading underscore (_CLEO_RegisterOpcode@8). lld strips that underscore when
+; it generates the export table, so the names are pinned here explicitly.
+EXPORTS
+    "_CLEO_RegisterOpcode@8" = CLEO_RegisterOpcode@8
+    Fake_Opcode = Fake_Opcode@0
+    Fake_Handler = Fake_Handler@0
